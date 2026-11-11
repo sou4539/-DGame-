@@ -88,6 +88,27 @@
     <Filter Include="Src\Application\GameObject\Camera\FPSCamera">
       <UniqueIdentifier>{cd662ee1-c913-4e31-addc-42ef89e2668c}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Src\Application\GameObject\Character">
+      <UniqueIdentifier>{1dd035bc-6e20-4f58-8210-f8b54ba145fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player">
+      <UniqueIdentifier>{6e01be68-44d2-419d-b930-d33429bb7269}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy">
+      <UniqueIdentifier>{bd676e33-35f7-4713-9be2-03dcd9801176}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\UI">
+      <UniqueIdentifier>{acc38b31-1aa8-4efd-94e8-1e3887167dc2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\UI\Control">
+      <UniqueIdentifier>{10f7e9c6-bce4-4cd9-a92f-316320c2c67f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\UI\GameUI">
+      <UniqueIdentifier>{161a7ed6-f611-46e8-bc7d-a46a316ae904}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\NPC">
+      <UniqueIdentifier>{8c0b2934-a392-4929-966a-aa0195d15292}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Pch.h">

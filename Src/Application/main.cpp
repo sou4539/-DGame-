@@ -318,7 +318,7 @@ void Application::Execute()
 
 		m_fpsController.Update();
 
-		std::string titleBar = "くろさきじゅぎょう FPS:" + std::to_string(m_fpsController.m_nowfps);
+		std::string titleBar = "3D 就職作品 FPS:" + std::to_string(m_fpsController.m_nowfps);
 		SetWindowTextA(m_window.GetWndHandle(), titleBar.c_str());
 	}
 

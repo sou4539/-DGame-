@@ -109,6 +109,18 @@
     <Filter Include="Src\Application\GameObject\Character\NPC">
       <UniqueIdentifier>{8c0b2934-a392-4929-966a-aa0195d15292}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Status">
+      <UniqueIdentifier>{4332149c-e43a-4ba8-948f-8238a84c393c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\Slime">
+      <UniqueIdentifier>{93963d7f-4718-429f-b11c-32751c844cc6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Stage">
+      <UniqueIdentifier>{252de5f3-c316-427e-84df-141a80d9e8dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Stage\Ground">
+      <UniqueIdentifier>{e7e7f7b1-06ab-4f01-96cc-1d9bca1475f7}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Pch.h">
@@ -294,6 +306,18 @@
     <ClInclude Include="Src\Application\GameObject\Camera\FPSCamera\FPSCamera.h">
       <Filter>Src\Application\GameObject\Camera\FPSCamera</Filter>
     </ClInclude>
+    <ClInclude Include="Src\Application\GameObject\Charcter\CharacterBase.h">
+      <Filter>Src\Application\GameObject\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\GameObject\Charcter\Player\Player.h">
+      <Filter>Src\Application\GameObject\Character\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\GameObject\Stage\Ground\Ground.h">
+      <Filter>Src\Application\GameObject\Stage\Ground</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\GameObject\Stage\StageBase.h">
+      <Filter>Src\Application\GameObject\Stage</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Pch.cpp">
@@ -448,6 +472,18 @@
     </ClCompile>
     <ClCompile Include="Src\Application\GameObject\Camera\FPSCamera\FPSCamera.cpp">
       <Filter>Src\Application\GameObject\Camera\FPSCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\GameObject\Charcter\CharacterBase.cpp">
+      <Filter>Src\Application\GameObject\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\GameObject\Charcter\Player\Player.cpp">
+      <Filter>Src\Application\GameObject\Character\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\GameObject\Stage\Ground\Ground.cpp">
+      <Filter>Src\Application\GameObject\Stage\Ground</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\GameObject\Stage\StageBase.cpp">
+      <Filter>Src\Application\GameObject\Stage</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
